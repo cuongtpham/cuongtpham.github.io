@@ -5,11 +5,11 @@ authors:
   - Do, T. Q.
   - Webb, B. M.
 # Sorting placeholder: the exact resubmission date is not recorded in the CV.
-date: "2026-01-01"
+date: "2026-12-04"
 publication_types:
-  - manuscript
-publication: "*Journal of Computing in Civil Engineering* (ASCE). Revised manuscript submitted (2026); not yet accepted."
-publication_short: "Journal of Computing in Civil Engineering (under review)"
+  - article-journal
+publication: "*Journal of Computing in Civil Engineering* (ASCE). Accepted for publication."
+publication_short: "Journal of Computing in Civil Engineering (accepted)"
 summary: "Deep learning-based object detection and geometric projection for estimating first-floor heights of elevated buildings."
 tags:
   - Submitted Manuscript
